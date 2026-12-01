@@ -20,7 +20,7 @@ This support will also map to the existing IPMI Chassis Control command.
 
 ## Background and References
 
-[phoshor-state-manager][2] implements the xyz.openbmc_project.State.\*
+[phosphor-state-manager][2] implements the xyz.openbmc_project.State.\*
 interfaces. These interfaces control and track the state of the BMC, Chassis,
 and Host within an OpenBMC managed system. The README within the repository can
 provide some further background information. [bmcweb][3], OpenBMC's web server

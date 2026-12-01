@@ -146,7 +146,7 @@ based on AST2400 and AST2500, but there is no design for managed NAND.
   rofs-b, and read-write). Additional partitions would be needed for a dual boot
   volume design.
 
-  If common space is needed for the U-Boot environment, is is redundantly stored
+  If common space is needed for the U-Boot environment, it is redundantly stored
   as file in partition 1. The U-Boot SPL will be located here. If this is not
   needed, partition 1 can remain unallocated.
 

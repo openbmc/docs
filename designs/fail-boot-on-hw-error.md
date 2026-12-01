@@ -94,7 +94,7 @@ block)
 See the phosphor-logging [callout][4] design for more information on callouts.
 
 A new `obmc-host-graceful-quiesce@.target` systemd target will be started. This
-new target will ensure a graceful shutdown of the host is initated and then
+new target will ensure a graceful shutdown of the host is initiated and then
 start the `obmc-host-quiesce@.target` which will stop the host and move the host
 state to Quiesced.
 

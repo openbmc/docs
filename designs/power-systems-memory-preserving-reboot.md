@@ -194,8 +194,8 @@ The NBD endpoints are cleared.
 
 #### 12 - HMC verifies dump and send dump DELETE to BMC
 
-HMC verifies the dump and send dump delete request to BMC BMC sends the dump
-delete message to hypervisor Hypervisor deletes dump in host memory.
+HMC verifies the dump and send dump delete request to BMC. BMC sends the dump
+delete message to hypervisor. Hypervisor deletes dump in host memory.
 
 ### Memory preserve reboot sequence
 

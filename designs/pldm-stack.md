@@ -438,7 +438,7 @@ support sensors, effecters or status. When the EM EID configuration is not
 available, the `Entity Auxiliary name PDR` should be added, so all sensors don't
 have the terminus number `TID#` in it anyhow.
 
-#### Teminus Discovery
+#### Terminus Discovery
 
 After the TID assignment steps, `pldmd` should go through `Terminus Discovery`
 steps:
@@ -545,8 +545,8 @@ described in 13.1 PLDM Event Message of
 [DSP0248 1.2.1](https://www.dmtf.org/sites/default/files/standards/documents/DSP0248_1.2.1.pdf).
 `pldmd` checks the response of `EventMessageSupported` command from PLDM
 terminus to identify if it can generate events. A PLDM sensor can work in event
-aync method if the `updateInterval` of all sensors in the same PLDM terminus are
-longer than final polling time. Before `pldmd` starts to receive async event
+async method if the `updateInterval` of all sensors in the same PLDM terminus
+are longer than final polling time. Before `pldmd` starts to receive async event
 from PLDM terminus, `pldmd` should remove the sensor from poll list and then
 send necessary commands (e.g., `EventMessageBufferSize` and `SetEventReceiver`)
 to PLDM terminus for the initialization.

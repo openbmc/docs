@@ -218,12 +218,12 @@ extend for this use case.
 ## Impacts
 
 - Create new interface GetRootCertificate in webserver which reads root
-  certificate from '/var/lib/bmcweb/RootCert' file.This API can handle muptiple
-  requests at the sametime.
+  certificate from '/var/lib/bmcweb/RootCert' file.This API can handle multiple
+  requests at the same time.
 - PLDM gets root certificate as soon as VMI boots and it writes to
   '/var/lib/bmcweb/RootCert'.
 - Implement D-Bus interface to create dbus object for each signCSR so that
-  multiple requests can work at the sametime. D-bus service:
+  multiple requests can work at the same time. D-bus service:
   xyz.openbmc_project.Certs.ca.authority.Manager Object path :
   /xyz/openbmc_project/certs/ca Interface : xyz.openbmc_project.Certs.Authority
   Method : SignCSR

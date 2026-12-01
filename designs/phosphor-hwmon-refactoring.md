@@ -6,7 +6,7 @@ Created: 2019/09/05
 
 ## Problem Description
 
-Convoluted code in phosphor-hwmon is imparing our ability to add features and
+Convoluted code in phosphor-hwmon is impairing our ability to add features and
 identify/fix bugs.
 
 ## Background and References

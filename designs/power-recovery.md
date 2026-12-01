@@ -156,7 +156,7 @@ When a UPS is present and a blackout or brownout condition occurs, the BMC must:
   entire system is imminent(i.e. a blackout scenario where BMC will also lose
   power and UPS is about to run out of power)
 - Not execute any automated power-on recovery logic to prevent power on/off
-  thrasing (this behavior is build-time configurable)
+  thrashing (this behavior is build-time configurable)
 
 ## Proposed Design
 

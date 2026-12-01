@@ -31,7 +31,7 @@ sometimes coming from other entities, such as the BIOS. Examples of these might
 be "DIMM-A0 encountered an uncorrectable ECC error" or "System boot successful".
 These SEL records are exposed as human readable strings, either natively by a
 OEM SEL design or by tools such as `ipmitool`, which are typically unique to
-each system or manufacturer, and could hypothethically change with a BMC or
+each system or manufacturer, and could hypothetically change with a BMC or
 firmware update, and are thus difficult to create automated tooling around. Two
 different vendors might use different strings to represent a critical
 temperature threshold exceeded: ["temperature threshold exceeded"][HPE-Example]
@@ -187,7 +187,7 @@ structure, metadata, or message strings evolve.
   application to be "Redfish aware" which limits decoupling between applications
   and external management interfaces. This also leaves gaps for reporting errors
   in different management interfaces, such as inband IPMI and PLDM. The approach
-  also does not provide comple-time assurance of appropriate metadata
+  also does not provide compile-time assurance of appropriate metadata
   collection, which can lead to producing code being out-of-date with the
   message registry definitions.
 

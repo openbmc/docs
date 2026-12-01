@@ -43,7 +43,7 @@ flowchart TD
     A[BMC reboot] --> B[Driver get the reboot cause]
     B --> C[Driver set the corresponding flag based on the reboot cause to /sys/class/watchdog/watchdog0/bootstatus]
     C --> D[phosphor-state-manager get the flag]
-    D --> E[Log the corresponding event based the the different flag]
+    D --> E[Log the corresponding event based on the different flag]
 ```
 
 After a BMC reboot, each BMC vendor’s driver first retrieves the reboot cause.
@@ -53,7 +53,7 @@ determine the type of reboot cause. Finally, it generates the corresponding
 event log based on the determination.
 
 This process ensures accurate logging and handling of different BMC reboot
-causes, improving system reliability and monitoring. Belows are the details of
+causes, improving system reliability and monitoring. Below are the details of
 the new additions and changes:
 
 1. Driver Provision by BMC Vendors:

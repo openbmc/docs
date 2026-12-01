@@ -165,8 +165,8 @@ Three high level changes are required in the phosphor button interface class
   initialization.
 
 - handleEvent() - This method may have custom event handling routines for the
-  respective button interface.This should be be called from the main even
-  handler function.
+  respective button interface.This should be called from the main event handler
+  function.
 
 ## The host selector switch interface
 

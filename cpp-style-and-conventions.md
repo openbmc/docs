@@ -425,7 +425,7 @@ if (this1 == that1
 ```
 
 - Long lines should have continuation start at the same level as the parens or
-  all all items inside the parens should be at a 2-level indent.
+  all items inside the parens should be at a 2-level indent.
 
 ```cpp
 reallyLongFunctionCall(foo,

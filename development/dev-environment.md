@@ -232,8 +232,8 @@ runqemu myBuild/build/tmp/deploy/images/qemux86/ nographic \
     qemuparams="-m 2048"
 ```
 
-- after that the all the a TAP network interface is added, and protocol like
-  ssh, scp, http work well.
+- after that a TAP network interface is added, and protocol like ssh, scp, http
+  work well.
 
 ## Sharing Downloads and Build Cache
 
