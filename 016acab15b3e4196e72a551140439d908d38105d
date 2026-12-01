@@ -62,6 +62,24 @@
       "message": "Can you help with the flow in case where virtual i2c bus number are dynamically assigned by the kernel? Current EM config requires bus number and target address to be known.",
       "revId": "016acab15b3e4196e72a551140439d908d38105d",
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "820686ec_a42e69e2",
+        "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
+        "patchSetId": 34
+      },
+      "lineNbr": 775,
+      "author": {
+        "id": 1000009
+      },
+      "writtenOn": "2026-12-01T02:10:46Z",
+      "side": 1,
+      "message": "The proposal gets us to a point where the configurations no-longer need to specify `Bus`, for the most part. The value for `Bus` can be derived by traversing segments in the configurations and then mapping that traversal into sysfs. Having done the traversal and mapping, Entity Manager can populate the value of the `Bus` property when it publishes the DBus object.",
+      "parentUuid": "14a69cd2_322f736b",
+      "revId": "016acab15b3e4196e72a551140439d908d38105d",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     }
   ]
 }
