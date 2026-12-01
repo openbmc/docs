@@ -68,7 +68,7 @@ Host openbmc.gerrit
   to the SSH entry if using AFS.
 - Your Gerrit Username can be found in Gerrit under Settings -> Profile ->
   Username
-- Ensure proper permissions for for your .ssh directory: `chmod 600 ~/.ssh/*`
+- Ensure proper permissions for your .ssh directory: `chmod 600 ~/.ssh/*`
 
 ### Confirm Setup Success
 

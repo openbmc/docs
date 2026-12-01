@@ -30,13 +30,12 @@ following classes of feature.
 
 ### Non configurable features
 
-Theses are features that are broadly applicable to all deployments of a
-subsystem either by general usage, or by requirements in a specification, and
-therefore don't need to be able to be configured. Examples of these would
-include, Http keep alive, Security features like timeouts and payload size
-limits, and required commands. These types of features generally show no
-user-facing impact to function, although might do things like improve
-performance.
+These are features that are broadly applicable to all deployments of a subsystem
+either by general usage, or by requirements in a specification, and therefore
+don't need to be able to be configured. Examples of these would include, Http
+keep alive, Security features like timeouts and payload size limits, and
+required commands. These types of features generally show no user-facing impact
+to function, although might do things like improve performance.
 
 Requires: Standards conformance, applicability to all flash-size systems, as
 well as all processor classes.

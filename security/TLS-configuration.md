@@ -372,7 +372,7 @@ curl --user root:0penBmc -k https://${bmc}/redfish/v1/Managers/bmc/Truststore/Ce
 An auto-generated self-signed server certificate is already present on OpenBMC
 by default. To use the certificate signed by our CA it must be replaced.
 Additionally we must upload to OpenBMC the private key that was used to sign the
-server certificate. A proper message mody can be prepared the with this command:
+server certificate. A proper message body can be prepared with this command:
 
 ```bash
 cat << END > replace_cert.json

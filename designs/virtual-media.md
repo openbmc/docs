@@ -178,7 +178,7 @@ initialization, and is not responsible for data transmission. For data there is
 a separate component responsible for handling CIFS/HTTPS traffic called NBDkit.
 
 Multiple, simultaneous connections are supported through spawning additional
-nbkit instances, the number of available instances for CIFS/HTTPS is configured
+nbdkit instances, the number of available instances for CIFS/HTTPS is configured
 and described in details in next chapter.
 
 Encryption is based on remote storage connection, and follows Intel's Best

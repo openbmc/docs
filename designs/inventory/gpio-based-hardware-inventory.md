@@ -403,11 +403,11 @@ probing of unrelated configuration.
 
 - Preventing duplication in case of multiple instances of e.g. fan
   board/daughter board/cable through an additional variable besides "Name" that
-  could then be used in the the configuration file of the entity. This is
-  already covered partially by `$index` but `$index` is not stable and depends
-  on order and count of the devices probed successfully. But this feature is
-  left out intentionally here to limit the scope. So multiple instances of a
-  daughter board may need multiple slightly different configuration files.
+  could then be used in the configuration file of the entity. This is already
+  covered partially by `$index` but `$index` is not stable and depends on order
+  and count of the devices probed successfully. But this feature is left out
+  intentionally here to limit the scope. So multiple instances of a daughter
+  board may need multiple slightly different configuration files.
 
 - Comparing to Chu Lin's design, this design is not focused on the IPMI or
   redfish use-case. It is separate from the external interface. It is assumed

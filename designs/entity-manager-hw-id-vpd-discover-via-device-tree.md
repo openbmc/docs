@@ -100,7 +100,7 @@ being made available on D-Bus will be enough to enable basic Entity-Manager
 identification of HPE baseboard hardware.
 
 In the future, HPE's behind-the-scenes reliance on u-Boot for this process may
-be reduced or removed entirely, but but those implementation details should not
+be reduced or removed entirely, but those implementation details should not
 affect how a service would collect data from the device-tree passed to the
 kernel from u-Boot. One alternative to modifying the flat device-tree would be
 to have values like 'model' set in the platform's device-tree source at image

@@ -135,16 +135,16 @@ over TCP specification][spdm-tcp-spec]
 For SPDM-over-PCIe-DOE, SPDM daemon need the PCIe device BDF to handle DOE
 mailbox discovery. Given that not all PCIe devices support DOE support SPDM, we
 cannot query about whether a DOE capable device supports SPDM. Therefore, we
-need a way to pass the device info to the dameon. However, PCIe device
+need a way to pass the device info to the daemon. However, PCIe device
 BDF(Bus:Device:Function) info are dynamically assigned during system boot. The
 same device may get assigned different BDF on different machine. What the daemon
 needs should be the PCIe device ID, which is identified by `VendorId:DeviceId`.
 For the convenience of configuration, we should pass PCIe device ID to the
 daemon, so that the daemon can enumerate all the PCIe devices and find the
 matching devices by their device ID. There are different ways to pass PCIe
-device ID info to the dameon, e.g., configuration file, command line parameters.
+device ID info to the daemon, e.g., configuration file, command line parameters.
 
-For PCIe DOE devices, SPDM daemon can enumerage all PCI devices under sysfs and
+For PCIe DOE devices, SPDM daemon can enumerate all PCI devices under sysfs and
 find out all BDFs with matching `VendorId:DeviceId`. SPDM daemon also needs to
 query `InventoryManager` to get all PCI device inventory paths. By querying
 `InventoryManager` managed objects and checking object interface
@@ -331,7 +331,7 @@ cases:
 - `SPDMGetSignedMeasurements` method test.
 - Enumerate trusted component D-Bus objects and check properties and
   associations.
-- Enumerate component integraty D-Bus objects and check properties and
+- Enumerate component integrity D-Bus objects and check properties and
   associations.
 
 ### Integration Test

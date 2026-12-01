@@ -142,7 +142,7 @@ original guard record store.
 
 ### Manual guard
 
-Creating manual gurad record, set the "Enabled" property to "false" to manually
+Creating manual guard record, set the "Enabled" property to "false" to manually
 guard a unit which is present in the inventory.
 
 #### redfish » v1 » Systems » system » Processors » CPU1

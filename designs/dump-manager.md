@@ -188,7 +188,7 @@ There will be a base dump entry with properties common to all types of dumps
   Specific types need to inherit from this common dump entry class and add
   specific properties.
 
-#### Additional propertries based on dump types
+#### Additional properties based on dump types
 
 ##### BMC Dump
 

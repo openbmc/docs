@@ -219,7 +219,7 @@ ensure the cause of the failure can be determined. This requires the errors
 logged by this service be put into `phosphor-debug-errors/errors_watch.yaml`.
 
 For service failures, a dump will be collected by default because the BMC will
-be moved into a Quisced state.
+be moved into a Quiesced state.
 
 Note that services which are short running applications responsible for
 transitioning the system from one target to another (i.e. chassis power on/off,

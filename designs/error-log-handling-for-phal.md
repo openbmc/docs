@@ -27,7 +27,7 @@ to the identified error.
 
 [Phosphor-logging][3] [Create][4] interface is used for creating PELs.
 
-pHAL layer constitutes below libraries and and these libraries return different
+pHAL layer constitutes below libraries and these libraries return different
 return codes.
 
 1. libipl used for initial program load
