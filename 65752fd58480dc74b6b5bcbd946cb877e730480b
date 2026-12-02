@@ -105,6 +105,30 @@
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ff97608_b0ecddfb",
+        "filename": "designs/mctp/compliance-tool.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1003042
+      },
+      "writtenOn": "2026-12-02T00:48:22Z",
+      "side": 1,
+      "message": "Yes, we\u0027re OK with that for this proposal. In live mode the tool uses AF_MCTP message sockets, so the kernel handles fragmentation and reassembly and the tool can\u0027t inject malformed or out-of-order fragments. Testing a remote endpoint\u0027s reassembly edge cases (packet sequence errors, missing SOM/EOM, tag mismatches, over-BTU fragments) is out of scope, since that would need raw packet injection below AF_MCTP.\n \nThe reassembler is used only in pcap mode, to rebuild messages from captured fragments so the same validators can check them. I\u0027ll update the design doc to make this explicit and to word the pcap-mode reassembly checks as analysis of captured traffic, not active testing. Raw-fragment injection could be a future extension.",
+      "parentUuid": "c8519e60_ba530207",
+      "range": {
+        "startLine": 49,
+        "startChar": 32,
+        "endLine": 50,
+        "endChar": 8
+      },
+      "revId": "65752fd58480dc74b6b5bcbd946cb877e730480b",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "96ab8f3e_a0f61f02",
@@ -272,6 +296,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e6fd0165_e986f223",
+        "filename": "designs/mctp/compliance-tool.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1003042
+      },
+      "writtenOn": "2026-12-02T00:48:22Z",
+      "side": 1,
+      "message": "Just confirmed the tool also works with the Kernel version 6.18.37. Updated document to reflect this correctly.",
+      "parentUuid": "e5b407c3_180790a3",
+      "range": {
+        "startLine": 129,
+        "startChar": 58,
+        "endLine": 130,
+        "endChar": 43
+      },
+      "revId": "65752fd58480dc74b6b5bcbd946cb877e730480b",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7be1662a_b002d509",
         "filename": "designs/mctp/compliance-tool.md",
         "patchSetId": 1
@@ -283,6 +331,24 @@
       "writtenOn": "2026-11-27T01:00:33Z",
       "side": 1,
       "message": "I\u0027d say that some elements of the MCTP base protocol would be out-of-scope here. For example, you don\u0027t seem to have a way to test sequence number RX semantics on the remote side.",
+      "revId": "65752fd58480dc74b6b5bcbd946cb877e730480b",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ae6af55_b3b7d030",
+        "filename": "designs/mctp/compliance-tool.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1003042
+      },
+      "writtenOn": "2026-12-02T00:48:22Z",
+      "side": 1,
+      "message": "Agreed, and thanks. The tool is a message-level requester over AF_MCTP, so the kernel owns packet construction and the tool can\u0027t set SOM/EOM or the packet sequence number, or send fragments out of order. Testing a remote endpoint\u0027s RX sequence-number semantics is therefore out of scope. The only transport-level fields the tool controls are the tag owner bit and message tag. In pcap mode the reassembler only rebuilds captured messages for the validators. It discards out-of-order fragments and doesn\u0027t judge the endpoint\u0027s behavior. I\u0027ll update the Scope section to list these transport-layer behaviors as out of scope: fragmentation and reassembly edge cases, packet sequence handling, SOM/EOM handling, and BTU enforcement. Testing them would need raw-packet injection below AF_MCTP, which could be a future extension.",
+      "parentUuid": "7be1662a_b002d509",
       "revId": "65752fd58480dc74b6b5bcbd946cb877e730480b",
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     }
