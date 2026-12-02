@@ -74,6 +74,69 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "72d84379_39bcdce2",
+        "filename": "designs/redfish-spdm-attestation.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1000022
+      },
+      "writtenOn": "2026-12-02T12:59:11Z",
+      "side": 1,
+      "message": "If configuration arrives later, how are runtime objects renamed or recreated?",
+      "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95c5e214_b360e227",
+        "filename": "designs/redfish-spdm-attestation.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1000022
+      },
+      "writtenOn": "2026-12-02T12:59:11Z",
+      "side": 1,
+      "message": "What happens to its ComponentIntegrity resource? Its required TargetComponentURI cannot point to a TrustedComponent that is not exposed.",
+      "range": {
+        "startLine": 347,
+        "startChar": 26,
+        "endLine": 349,
+        "endChar": 24
+      },
+      "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69e61aff_d35d23c8",
+        "filename": "designs/redfish-spdm-attestation.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1000022
+      },
+      "writtenOn": "2026-12-02T12:59:11Z",
+      "side": 1,
+      "message": "What happens when protected target cannot be resolved?\n- Does spdmd create the TrustedComponent object without the integrated_into association and watch for the inventory object to appear? If so, does BMCWeb withhold the Redfish resource until the required Links.IntegratedInto can be populated?\n- Or does spdmd defer creating the TrustedComponent object until the protected inventory target is available?",
+      "range": {
+        "startLine": 374,
+        "startChar": 0,
+        "endLine": 377,
+        "endChar": 19
+      },
+      "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "61d87196_7454dc5d",
         "filename": "designs/redfish-spdm-attestation.md",
         "patchSetId": 2
@@ -138,6 +201,23 @@
       "side": 1,
       "message": "Acknowledged",
       "parentUuid": "4e8dd6a7_2faf65d0",
+      "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71812660_aad922d3",
+        "filename": "designs/redfish-spdm-attestation.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1000022
+      },
+      "writtenOn": "2026-12-02T12:59:11Z",
+      "side": 1,
+      "message": "Do we need one more association, component integrity object pointing to it\u0027s transport object?",
       "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     }
