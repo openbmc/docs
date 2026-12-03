@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2d9c1de4_bea5bb1e",
+        "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
+        "patchSetId": 38
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000009
+      },
+      "writtenOn": "2026-12-03T23:55:11Z",
+      "side": 1,
+      "message": "The statement about I2C here is mainly framing for later discussion. The descriptions of reverse and forward traversals below is initially done in terms of I2C.\n\nHowever, I2C is not the only transport supported by this proposal. For example, it discusses USB fairly extensively below. Appendix A covers the general case of board discovery by PLDM FRU over MCTP. That\u0027s addressed in the abstract with regard to the MCTP transport. Appendix B discusses traversals for MCTP neighbours connected by USB. The proposal describes the extended Port schema for the purpose of correlating buses over connectors (both by connected segment, and separate buses related by traversing the same port).\n\nDo you still feel that something needs to be changed here?",
+      "parentUuid": "24c3c11a_4da1e879",
+      "revId": "8af3bf22d624216ed916d96c4a085840d0dc690e",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0dd2f774_e622849c",
         "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
         "patchSetId": 38
@@ -37,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5cb22894_c842be08",
+        "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
+        "patchSetId": 38
+      },
+      "lineNbr": 617,
+      "author": {
+        "id": 1000009
+      },
+      "writtenOn": "2026-12-03T23:55:11Z",
+      "side": 1,
+      "message": "Yes, though it\u0027s not abandoned because it\u0027s not a problem or otherwise wrong. My feeling is it\u0027s abandoned because the framing of the argument was sorta inflammatory for the maintainers involved, and therefore the proposal failed to make progress.",
+      "parentUuid": "0dd2f774_e622849c",
+      "revId": "8af3bf22d624216ed916d96c4a085840d0dc690e",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e9a753ab_9653b0da",
         "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
         "patchSetId": 38
@@ -48,6 +84,24 @@
       "writtenOn": "2026-12-03T21:55:13Z",
       "side": 1,
       "message": "Is xyz.openbmc_project.Inventory.Item.MCTPDevice a new Inventory Item interface ? Also any reason this is suffixed as MCTP specific ?",
+      "revId": "8af3bf22d624216ed916d96c4a085840d0dc690e",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "791b6817_3966ff4e",
+        "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
+        "patchSetId": 38
+      },
+      "lineNbr": 1874,
+      "author": {
+        "id": 1000009
+      },
+      "writtenOn": "2026-12-03T23:55:11Z",
+      "side": 1,
+      "message": "\u003e Is xyz.openbmc_project.Inventory.Item.MCTPDevice a new Inventory Item interfac\n\nYes, it\u0027s something I invented on the spot for the purpose of this diagram.\n\n\u003e Also any reason this is suffixed as MCTP specific ?\n\nThe motivation for it is that EM will need to know that it\u0027s an MCTP-capable device that exposed the FRU data, in order to select the correct traversal strategy for resolving the device\u0027s location (in this case it will need to take the GRTE path components and feed them into the algorithm outlined above for mctpreactor to resolve the device location).",
+      "parentUuid": "e9a753ab_9653b0da",
       "revId": "8af3bf22d624216ed916d96c4a085840d0dc690e",
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     }
