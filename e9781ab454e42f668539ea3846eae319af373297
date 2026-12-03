@@ -24,6 +24,30 @@
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e0db3fd_029b210a",
+        "filename": "designs/mctp/compliance-tool.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1003042
+      },
+      "writtenOn": "2026-12-03T00:49:41Z",
+      "side": 1,
+      "message": "Yes, we\u0027re aware of DSP0280 and the DMTF PMCI-Protocol-Validator that implements it, and we see them as complementary rather than a re-work. DSP0280 defines a test interface (a Test Client talking to a Test Service running next to the device) for delivering and encoding PMCI test traffic. It doesn\u0027t define what to test or what counts as a pass or fail. Our tool is the conformance layer: spec-derived positive, negative, truncated and idempotency test vectors for MCTP Control, PLDM and SPDM, each with a Pass/Fail verdict, a spec section citation and HTML/CSV reports for CI. It also runs natively over AF_MCTP on the BMC with no extra Test Service daemon, and it covers SPDM 1.0–1.4, which the DMTF validator doesn\u0027t cover.\n\nPlease also find a table of the differences below.\n                       PMCI Protocol Validator     MCTP Stack Compliance Tool\n---------------------  --------------------------  ---------------------------\nWhat it is             Library to build/parse      Test tool that judges\n                       PMCI messages               endpoint responses\nOutput                 Packets                     Pass/Fail + spec citations\n                                                   + HTML/CSV reports\nReaches device via     DSP0280 Test Service        Native AF_MCTP on the BMC\nExtra BMC daemon       Required (Test Service)     None\nNegative/malformed     No                          Yes, per command\n tests\nOffline pcap analysis  No                          Yes\nSPDM                   No (separate DMTF tool)     Yes, v1.0-1.4 (no sessions)\nSpec breadth           18 specs                    MCTP, PLDM 0/2, SPDM",
+      "parentUuid": "326fbfca_dd4a7fa8",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 65
+      },
+      "revId": "e9781ab454e42f668539ea3846eae319af373297",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4571174b_17277c4f",
@@ -72,6 +96,30 @@
       "writtenOn": "2026-12-01T18:10:57Z",
       "side": 1,
       "message": "Are any of these people qualified per https://github.com/openbmc/docs/blob/master/community-membership.md#subproject-owner ?",
+      "range": {
+        "startLine": 457,
+        "startChar": 0,
+        "endLine": 463,
+        "endChar": 11
+      },
+      "revId": "e9781ab454e42f668539ea3846eae319af373297",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9b39fef_25db954c",
+        "filename": "designs/mctp/compliance-tool.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1003042
+      },
+      "writtenOn": "2026-12-03T00:49:41Z",
+      "side": 1,
+      "message": "Yes, our group has qualified contributors. We\u0027ll add their names to the list.",
+      "parentUuid": "5eda84d8_06c123ca",
       "range": {
         "startLine": 457,
         "startChar": 0,
