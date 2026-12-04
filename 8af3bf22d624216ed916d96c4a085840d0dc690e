@@ -36,6 +36,24 @@
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f63c4f78_47444294",
+        "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
+        "patchSetId": 38
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1001758
+      },
+      "writtenOn": "2026-12-04T21:25:10Z",
+      "side": 1,
+      "message": "Acknowledged. Thanks for clarifyung.",
+      "parentUuid": "2d9c1de4_bea5bb1e",
+      "revId": "8af3bf22d624216ed916d96c4a085840d0dc690e",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0dd2f774_e622849c",
@@ -102,6 +120,24 @@
       "side": 1,
       "message": "\u003e Is xyz.openbmc_project.Inventory.Item.MCTPDevice a new Inventory Item interfac\n\nYes, it\u0027s something I invented on the spot for the purpose of this diagram.\n\n\u003e Also any reason this is suffixed as MCTP specific ?\n\nThe motivation for it is that EM will need to know that it\u0027s an MCTP-capable device that exposed the FRU data, in order to select the correct traversal strategy for resolving the device\u0027s location (in this case it will need to take the GRTE path components and feed them into the algorithm outlined above for mctpreactor to resolve the device location).",
       "parentUuid": "e9a753ab_9653b0da",
+      "revId": "8af3bf22d624216ed916d96c4a085840d0dc690e",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce3e2a3a_a0e5947f",
+        "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
+        "patchSetId": 38
+      },
+      "lineNbr": 1874,
+      "author": {
+        "id": 1001758
+      },
+      "writtenOn": "2026-12-04T21:25:10Z",
+      "side": 1,
+      "message": "It sounds more like InventorySource rather than InventoryDevice, just like FruDevice interface exposes the inventory source for IPMI Frus for inventory probing in EM, isn\u0027t it ?",
+      "parentUuid": "791b6817_3966ff4e",
       "revId": "8af3bf22d624216ed916d96c4a085840d0dc690e",
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     }
