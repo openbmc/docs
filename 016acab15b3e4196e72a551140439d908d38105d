@@ -98,6 +98,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cc516209_77ab5950",
+        "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
+        "patchSetId": 34
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1001712
+      },
+      "writtenOn": "2026-12-07T09:24:00Z",
+      "side": 1,
+      "message": "\u003e Do you have concrete examples of cyclic connections?\n\nAn example could be AMD XGMI. In the diagram each GPU is connected to all 7 neighbors.\n\nhttps://instinct.docs.amd.com/projects/virt-drv/en/latest/userguides/XGMI_configuration.html\n\nThe OCP open accelerator module specification describes several mesh topologies that are possible. \n\nhttps://www.opencompute.org/documents/oai-oam-base-specification-r2-0-v1-0-20230919-pdf/\n\nAnother example could be the Nvidia HGX A100\n\nhttps://developer.nvidia.com/blog/introducing-hgx-a100-most-powerful-accelerated-server-platform-for-ai-hpc/#putting_the_hgx_a100_4-gpu_server_platform_together\n\n\u003e The four A100 GPUs on the GPU baseboard are directly connected with NVLink, enabling full connectivity. Any A100 GPU can access any other A100 GPU’s memory using high-speed NVLink ports. The A100-to-A100 peer bandwidth is 200 GB/s bi-directional,\n\nThese are examples i found through search.\n\n`DSP0236 v1.4.0` also describes that an MCTP device may be reached via multiple paths over different transports under `9.3.2 / Figure 18`",
+      "parentUuid": "cf053cb4_f17a216f",
+      "range": {
+        "startLine": 294,
+        "startChar": 17,
+        "endLine": 294,
+        "endChar": 64
+      },
+      "revId": "016acab15b3e4196e72a551140439d908d38105d",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4a4d7a17_b37147ad",
         "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
         "patchSetId": 34
