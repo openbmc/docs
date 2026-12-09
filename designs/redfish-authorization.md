@@ -62,8 +62,8 @@ Phosphor-user-manager is an OpenBMC daemon that does user management.
 It exposes DBus APIs to dynamically add users, manage users' attributes (e.g.,
 group, privileges, status, and account policies). It has a hardcoded list of
 user groups (SSH, IPMI, Redfish, Web) and a hardcoded list of privileges
-("priv-admin", "priv-operator", "priv-user", "priv-noaccess"). These privileges
-are implemented as Linux secondary groups.
+("priv-admin", "priv-operator", "priv-user"). These privileges are implemented
+as Linux secondary groups.
 
 It also integrates LDAP (supports either ActiveDirectory or OpenLDAP) for remote
 user management, where BMC acts as a LDAP client and uses nslcd to automatically
@@ -99,17 +99,15 @@ convert the privileges to Redfish roles. The hardcoded map is listed below:
 | priv-admin                                               | Administrator        |
 | priv-operator                                            | Operator             |
 | priv-user                                                | ReadOnly             |
-| priv-noaccess                                            | NoAccess             |
 
 To map Redfish role to their assigned Redfish privileges, BMCWeb implements the
 following hardcoded map:
 
 | BMCWeb Redfish Roles | Assigned Redfish Privileges                                                            |
 | -------------------- | -------------------------------------------------------------------------------------- |
-| Administrator        | "Login", "ConfigureManager", "ConfigureUsers", "ConfigureSelf", "ConfigureComponents"} |
+| Administrator        | "Login", "ConfigureManager", "ConfigureUsers", "ConfigureSelf", "ConfigureComponents"  |
 | Operator             | "Login", "ConfigureSelf", "ConfigureComponents"                                        |
 | ReadOnly             | "Login", "ConfigureSelf"                                                               |
-| NoAccess             | NA                                                                                     |
 
 At compile time, BMCWeb assigns each operation of each entity a set of required
 Redfish Privileges. An authorization action is performed when a BMCWeb route

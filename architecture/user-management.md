@@ -214,8 +214,10 @@ IPMI                                | Common User Manager                |   pam
 ------------------------------------|------------------------------------|-----------------------------|
 1. User sends Set User Name command.|                                    |                             |
 IPMI Sends D-Bus command to         |                                    |                             |
-to user-manager with User Name      |                                    |                             |
-Groups & privileges (No Password) (REQ)--------->                        |                             |
+to user-manager with User Name,     |                                    |                             |
+Groups, default 'priv-user'         |                                    |                             |
+privilege and user disabled         |                                    |                             |
+(No Password)                     (REQ)--------->                        |                             |
 (Note: Configurations for other     |                                    |                             |
 commands like Set User Access /     |                                    |                             |
 Channel access has to be stored     |                                    |                             |
