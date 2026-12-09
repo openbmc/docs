@@ -170,6 +170,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9bbc0151_d199ff02",
+        "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
+        "patchSetId": 34
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1000009
+      },
+      "writtenOn": "2026-12-09T00:09:54Z",
+      "side": 1,
+      "message": "\u003e i see this as an issue of stacking abstractions. If the underlying abstraction is incomplete, the one we build on top will inherit these limitations.\n\nSure, I wasn\u0027t suggesting that we don\u0027t need to solve it, rather that the fact that it\u0027s not yet solved doesn\u0027t invalidate the proposal I\u0027ve put together here. It just needs some effort.\n\n\n\u003e \u003e Sure, but bus management for the purpose of MCTP is directional (bus owner) and so we have a natural source of sidedness.\n\n\n\u003e Can a bus owner change? Could a redundant BMC design have multiple possible bus owners, which would change the sidedness at boot time ?\n\n\nI think I made an error with that off-the-cuff remark. I share your concerns and wasn\u0027t contending the ultimate point, was just making a technical observation that ignored the context for my own amusement.\n\n\u003e If we model associations as relations, maybe we should have a symmetrical one and the mapper should support it, to be able to model hardware without interpreting some sidedness that may not be there or may change at runtime.\n\nYes, I agree, but that means the existing `connecting` / `connecting_to` associations need work, yes? That\u0027s where I was asking how you think we should proceed.\n\n\u003e Usually that would be the primary BMC, but avoiding hardcoding of sidedness allows multiple BMC / SMC to refer to the same location identity in a shared graph by transforming the location identity to be relative to a shared anchor.\n\n\nSure. Perhaps we can define a difference operator for paths, and if taking the difference yields prefixes relative to each path\u0027s root controller then we can consider the shared path segments to be the device\u0027s location identity.\n\nThat said a location identity for the device may contain multiple paths anyway, as there may be multiple interfaces to the device (e.g. PCIe and I2C). A device is identified by any path in the set. Redundant BMCs adding new paths from new root controllers doesn\u0027t change that fact, perhaps we just add these new paths to the set as well.",
+      "parentUuid": "c766d2f7_9db393b1",
+      "range": {
+        "startLine": 294,
+        "startChar": 17,
+        "endLine": 294,
+        "endChar": 64
+      },
+      "revId": "016acab15b3e4196e72a551140439d908d38105d",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4a4d7a17_b37147ad",
         "filename": "designs/inventory-associations-for-bridged-mctp-endpoints.md",
         "patchSetId": 34
