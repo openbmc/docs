@@ -788,6 +788,24 @@
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3899c3a9_023dbaf7",
+        "filename": "designs/mctp/compliance-tool.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1003194
+      },
+      "writtenOn": "2026-12-10T22:04:53Z",
+      "side": 1,
+      "message": "Agreed, the language and build system are implementation choices rather than requirements, so we have removed that line.\n \nWe chose C++ because the tool runs on the BMC itself, using the same kernel MCTP routes and drivers as in deployment, and BMC images do not generally include Python or scapy. This follows the existing pattern of pldmtool in openbmc/pldm, which is a C++ PLDM requester that runs on the BMC and talks to endpoints over MCTP. The compliance tool works in the same way, but adds spec compliance checks and covers MCTP Control, PLDM, and SPDM.\n \nThe tool also checks response-time limits for all three protocols. A compiled binary keeps the tool\u0027s own delay small and consistent on the BMC\u0027s limited CPU, so the measurements reflect the endpoint and not the tool.",
+      "parentUuid": "d9f8678b_538808e0",
+      "revId": "419470215811ea3aefbe57b81303030082f5c46a",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "96ed5271_64843c1a",
@@ -1310,6 +1328,24 @@
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f280fcd_c227b063",
+        "filename": "designs/mctp/compliance-tool.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1003194
+      },
+      "writtenOn": "2026-12-10T22:04:53Z",
+      "side": 1,
+      "message": "Agreed, thank you for clarifying the intent of this section. We have rewritten it to state that there is no impact on general OpenBMC development, as the tool is a standalone test utility that is used only when needed.",
+      "parentUuid": "075cb8ba_39a0cada",
+      "revId": "419470215811ea3aefbe57b81303030082f5c46a",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "39eabd37_fa2e15bc",
@@ -1323,6 +1359,24 @@
       "writtenOn": "2026-12-02T23:39:47Z",
       "side": 1,
       "message": "How is the tool deployed?",
+      "revId": "419470215811ea3aefbe57b81303030082f5c46a",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0d337e0_7e1143d9",
+        "filename": "designs/mctp/compliance-tool.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1003194
+      },
+      "writtenOn": "2026-12-10T22:04:53Z",
+      "side": 1,
+      "message": "The tool is built with meson into a single compliance-tool executable. On OpenBMC it is packaged by an optional Yocto recipe and added to development or test images when needed. We have updated Upgradability Impact to say this.",
+      "parentUuid": "39eabd37_fa2e15bc",
       "revId": "419470215811ea3aefbe57b81303030082f5c46a",
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     },
