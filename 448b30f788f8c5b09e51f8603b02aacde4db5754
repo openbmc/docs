@@ -109,6 +109,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "11b22af1_d32a81a4",
+        "filename": "designs/redfish-spdm-attestation.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1003181
+      },
+      "writtenOn": "2026-12-16T19:32:51Z",
+      "side": 1,
+      "message": "Yes, the Ordering section there covers the common ordering problem and PS3 now references it. spdmd follows that cache approach while still starting from the endpoint.\n\nI tried it with a prototype: an endpoint whose configured_by appeared later was first published as \u003cnetwork\u003e_\u003cEID\u003e. Once the record was found, spdmd removed its TrustedComponent and ComponentIntegrity objects and recreated them under TrustedComponentName, since D-Bus object paths cannot be renamed.",
+      "parentUuid": "ea7d300c_b1d15e96",
+      "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "95c5e214_b360e227",
         "filename": "designs/redfish-spdm-attestation.md",
         "patchSetId": 2
@@ -132,6 +150,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0f442164_89c3a59c",
+        "filename": "designs/redfish-spdm-attestation.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1003181
+      },
+      "writtenOn": "2026-12-16T19:32:51Z",
+      "side": 1,
+      "message": "Updated. Right, so Redfish does not show a ComponentIntegrity for it either, since its TargetComponentURI points to the TrustedComponent. Both objects are still on D-Bus",
+      "parentUuid": "95c5e214_b360e227",
+      "range": {
+        "startLine": 347,
+        "startChar": 26,
+        "endLine": 349,
+        "endChar": 24
+      },
+      "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "69e61aff_d35d23c8",
         "filename": "designs/redfish-spdm-attestation.md",
         "patchSetId": 2
@@ -143,6 +185,30 @@
       "writtenOn": "2026-12-02T12:59:11Z",
       "side": 1,
       "message": "What happens when protected target cannot be resolved?\n- Does spdmd create the TrustedComponent object without the integrated_into association and watch for the inventory object to appear? If so, does BMCWeb withhold the Redfish resource until the required Links.IntegratedInto can be populated?\n- Or does spdmd defer creating the TrustedComponent object until the protected inventory target is available?",
+      "range": {
+        "startLine": 374,
+        "startChar": 0,
+        "endLine": 377,
+        "endChar": 19
+      },
+      "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "afb6f2e2_1ef0159e",
+        "filename": "designs/redfish-spdm-attestation.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1003181
+      },
+      "writtenOn": "2026-12-16T19:32:51Z",
+      "side": 1,
+      "message": "Updated. It is the first one. spdmd creates the TrustedComponent as soon as the SPDM record is found, without integrated_into, and adds the association when the inventory object shows up. It does not wait for it. For an integrated RoT, BMCWeb shows the TrustedComponent only once IntegratedInto can be filled. Both are in PS3 now",
+      "parentUuid": "69e61aff_d35d23c8",
       "range": {
         "startLine": 374,
         "startChar": 0,
@@ -202,6 +268,24 @@
       "side": 1,
       "message": "Hi @angawade@nvidia.com, could you update the document with the changes for L386 and L390 when you have time?",
       "parentUuid": "0d9ff2b4_9fa2c3c6",
+      "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e128aa15_e14c8f6b",
+        "filename": "designs/redfish-spdm-attestation.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1003181
+      },
+      "writtenOn": "2026-12-16T19:32:51Z",
+      "side": 1,
+      "message": "Updated. It now points to https://gerrit.openbmc.org/c/openbmc/docs/+/96378 for configured_by and the new Ordering section points to the Ordering section there",
+      "parentUuid": "feb7004d_90f1f6e1",
       "revId": "448b30f788f8c5b09e51f8603b02aacde4db5754",
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     },
