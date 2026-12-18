@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81bf6892_e2770918",
+        "filename": "designs/code-update.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 525,
+      "author": {
+        "id": 1001758
+      },
+      "writtenOn": "2026-12-18T22:37:53Z",
+      "side": 1,
+      "message": "How are you going to inform client about this ? I think its better to mention some event here - probably UpdateSkipped ?",
+      "revId": "bf6e1f7e9b7d6e78ee8997bde3756944f4424f1c",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3fe50dba_8b81b48f",
+        "filename": "designs/code-update.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 1001758
+      },
+      "writtenOn": "2026-12-18T22:37:53Z",
+      "side": 1,
+      "message": "\u003e Clients must therefore not start a recovery while a regular\nupdate of the same device is in progress.\n\nDoesn\u0027t the recovery spec provide any status which can be used by recovery daemons to query device and skip recovery updates ?",
+      "revId": "bf6e1f7e9b7d6e78ee8997bde3756944f4424f1c",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "681e3886_fa226f99",
+        "filename": "designs/code-update.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 621,
+      "author": {
+        "id": 1001758
+      },
+      "writtenOn": "2026-12-18T22:37:53Z",
+      "side": 1,
+      "message": "\u003e same\n  type devices with identical transfer settings and FirmwareInfo are therefore\n  aggregated behind a single software object, and the client targets its\n  FirmwareInventory entry\n  \n  \n  Even if those devices are on different buses and addresses ? How do you relate this back to config exposed by EM ?",
+      "revId": "bf6e1f7e9b7d6e78ee8997bde3756944f4424f1c",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56f5b97d_8bd24211",
+        "filename": "designs/code-update.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 623,
+      "author": {
+        "id": 1001758
+      },
+      "writtenOn": "2026-12-18T22:37:53Z",
+      "side": 1,
+      "message": "How do you know all these EM entries needs to expose one single instance?",
+      "revId": "bf6e1f7e9b7d6e78ee8997bde3756944f4424f1c",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e8409cd_aa64fcf2",
+        "filename": "designs/code-update.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 635,
+      "author": {
+        "id": 1001758
+      },
+      "writtenOn": "2026-12-18T22:37:53Z",
+      "side": 1,
+      "message": "\u003e  instances that do not respond or report healthy are\n  skipped,\n  \n  How is this reported to client as you failed to update them ?",
+      "revId": "bf6e1f7e9b7d6e78ee8997bde3756944f4424f1c",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "baf751d4_f449cefd",
+        "filename": "designs/code-update.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 1001758
+      },
+      "writtenOn": "2026-12-18T22:37:53Z",
+      "side": 1,
+      "message": "Based on your latest update you are referring to multi target update here (using same image). This aggregate use case doesn\u0027t align with the requirement# 14, so lets keep this as a separate patch for discussion.",
+      "revId": "bf6e1f7e9b7d6e78ee8997bde3756944f4424f1c",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71b09f77_ed684590",
+        "filename": "designs/code-update.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1001758
+      },
+      "writtenOn": "2026-12-18T22:37:53Z",
+      "side": 1,
+      "message": "Lets mention this in the gerrit description instead.",
+      "revId": "bf6e1f7e9b7d6e78ee8997bde3756944f4424f1c",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    }
+  ]
+}
