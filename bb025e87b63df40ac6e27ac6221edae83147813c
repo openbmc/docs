@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4cc93ac1_f6c59f71",
+        "filename": "designs/device-dump-collection.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000086
+      },
+      "writtenOn": "2026-12-21T12:31:58Z",
+      "side": 1,
+      "message": "Thanks for this proposal. \nIt is known that the existing PDC infrastructure does not completely address non-BMC-specific dump use cases. The OpenPOWER dump extensions partially address some of these use cases, although some implementations are OpenPOWER-specific. As discussed earlier, this proposal is also trying to solve similar problems.\n\nIt may be worth documenting the missing use cases we want to address and getting a high-level understanding of the requirements before proposing a cleaner architectural solution. PDC was initially implemented to address BMC dump use cases, and we later started extending it to support host dumps.\n\nConsidering the recent supports in phosphor-logging, particularly Event Extensions(https://github.com/openbmc/docs/blob/master/designs/event-logging.md#event-extensions)  and CPER handling (https://github.com/openbmc/docs/blob/master/designs/cper-event-logs.md) , we should also explore opportunities to handle smaller diagnostic data (e.g., \u003c4 MB) through logging extensions and use the dump infrastructure for larger diagnostic data. This is another area worth evaluating.\n\nA few clarifications regarding your proposal:\n- Why is inventory-based device ownership the primary abstraction? Not all dumps map to a single physical device, and some diagnostic capabilities must remain available even when inventory or other services are unavailable.\n- How would this support multiple dump types or collectors for the same device? Removing the dump capability when two collectors claim a device seems unnecessarily restrictive.\n- How would long-running and externally generated dumps be handled? Some host dumps span reboots, remain in host memory, or require deferred offload rather than immediate FD streaming.\nI am happy to collaborate on finding a cleaner approach that builds on the existing infrastructure.\n\nAdding @ed@tanous.net @patrick@stwcx.xyz to comment on any additional use case need to consider other than https://github.com/openbmc/docs/blob/29c25ef91af48c984ac1e98fa0fff7c04bde2762/designs/dump-manager.md?plain\u003d1#L40 and GPU specific use case and Larger CPER dump handling etc.",
+      "revId": "bb025e87b63df40ac6e27ac6221edae83147813c",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    }
+  ]
+}
