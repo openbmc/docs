@@ -46,6 +46,30 @@
       },
       "revId": "2cfb69b79b58eda785136fe3ae1cf8c87c197d57",
       "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9aac6227_3f88cb8a",
+        "filename": "designs/redfish-spdm-attestation.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1003181
+      },
+      "writtenOn": "2026-12-23T10:45:12Z",
+      "side": 1,
+      "message": "I think the sentence here is about the Redfish URIs, I can reword it if needed. \nOn D-Bus the certificates are separate objects under /xyz/openbmc_project/certs/devices.\n\nThe TrustedComponent represents the physical RoT, either a separate chip or a hardware block integrated into the device. So inventory seems appropriate for it. \nI see that the TPM in smbios-mdr also uses the same interface under inventory: https://gerrit.openbmc.org/c/openbmc/smbios-mdr/+/79995\n\nIf you prefer a different path, I can change it to `/xyz/openbmc_project/trusted_components` and update the document as well.Please suggest.",
+      "parentUuid": "26e35eba_d658f490",
+      "range": {
+        "startLine": 274,
+        "startChar": 24,
+        "endLine": 274,
+        "endChar": 33
+      },
+      "revId": "2cfb69b79b58eda785136fe3ae1cf8c87c197d57",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
     }
   ]
 }
